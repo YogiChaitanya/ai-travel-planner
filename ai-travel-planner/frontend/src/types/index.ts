@@ -1,0 +1,1 @@
+// TypeScript type mappings for client consistency
